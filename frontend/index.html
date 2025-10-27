@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Course PDF Q&A</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Course Content Chatbot</h1>
+      <section id="upload-section">
+        <h2>Upload Course PDF</h2>
+        <input type="file" id="pdfUpload" />
+        <button id="uploadBtn">Upload</button>
+        <div id="uploadStatus"></div>
+      </section>
+
+      <section id="ask-section" style="display: none">
+        <h2>Ask a question</h2>
+        <input
+          type="text"
+          id="questionInput"
+          placeholder="Enter your question…"
+        />
+        <button id="askBtn">Ask</button>
+        <div id="answerArea"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+PyPDF2
+fastapi
+uvicorn
+python-dotenv
+requests
